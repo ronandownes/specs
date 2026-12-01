@@ -1,0 +1,2252 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ronan Downes's searchable, copyable working versions of learning outcomes, with links to official original specifications.">
+  <title>My Learning Outcomes · Well Connected</title>
+  <style>
+    :root{color-scheme:light;--ink:#172a31;--muted:#52666d;--line:#d5e0e3;--paper:#fff;--wash:#f3f8f8;--blue:#12617b;--green:#14745b}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font:1rem/1.58 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue)}
+    .topbar{background:#fff;border-bottom:1px solid var(--line)}.topbar-inner{max-width:1120px;margin:auto;padding:.75rem 1.25rem;display:flex;gap:1.3rem;flex-wrap:wrap;align-items:center}.brand{font-weight:750;text-decoration:none;color:var(--ink);margin-right:auto}
+    main{max-width:1120px;margin:auto;padding:1.5rem 1.25rem 3rem}.eyebrow{margin:0 0 .4rem;color:var(--green);font-size:.82rem;font-weight:750;letter-spacing:.08em;text-transform:uppercase}h1{font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;margin:.1rem 0 .5rem}.intro{max-width:75ch;color:var(--muted);margin:.5rem 0 1.2rem}
+    .jump{display:flex;flex-wrap:wrap;gap:.55rem;margin:1rem 0 1.3rem}.jump a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .75rem;text-decoration:none;font-size:.95rem}.searchbar{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:1.1rem 0}input[type=search]{font:inherit;min-width:min(100%,24rem);padding:.68rem .8rem;border:1px solid #9aafb5;border-radius:.55rem;background:#fff;color:var(--ink)}#search-status{font-size:.92rem;color:var(--muted)}
+    .guide-list{display:grid;gap:.85rem}details.guide{background:var(--paper);border:1px solid var(--line);border-radius:.8rem;overflow:hidden}details.guide[hidden]{display:none}details.guide summary{cursor:pointer;list-style:none;padding:1rem 1.15rem;display:flex;align-items:center;gap:.75rem;flex-wrap:wrap}details.guide summary::-webkit-details-marker{display:none}details.guide summary::after{content:"+";margin-left:auto;color:var(--blue);font-size:1.35rem;font-weight:700}details.guide[open] summary::after{content:"−"}.guide-title{font-size:1.16rem;font-weight:750}.badge{font-size:.84rem;font-weight:700;padding:.2rem .55rem;border-radius:999px;background:#e4f2ee;color:#165e4c}.badge.original{background:#edf1f3;color:#4b6067}
+    .guide-body{padding:0 1.15rem 1.25rem;border-top:1px solid var(--line)}.guide-meta{color:var(--muted);margin:.75rem 0 .35rem}.guide-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin:.7rem 0 1rem}button{font:inherit;font-weight:700;border:1px solid #0e6079;border-radius:.5rem;background:#0e6079;color:white;padding:.56rem .8rem;cursor:pointer}button:hover{background:#094b60}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #e8a82e;outline-offset:3px}.copy-status{font-size:.92rem;color:var(--green);min-height:1.3em}.source-note{padding:.75rem .85rem;border-left:4px solid #8fc2b0;background:#f2f9f6;color:#304e46}pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;background:#fbfcfc;border:1px solid var(--line);border-radius:.55rem;padding:1rem;margin:.75rem 0 0;font:1rem/1.58 ui-monospace,"Cascadia Code",Consolas,monospace;color:#1b3037}.footer-note{margin-top:1.5rem;padding:1rem;background:#fff;border:1px solid var(--line);border-radius:.8rem;color:var(--muted)}
+    @media(max-width:600px){main{padding:1.1rem .85rem 2rem}.topbar-inner{padding:.7rem .85rem}.guide-title{font-size:1.04rem}pre{font-size:.94rem}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+  <nav class="topbar" aria-label="Site navigation"><div class="topbar-inner"><a class="brand" href="https://ronandownes.github.io/">Well Connected</a><a href="index.html">Official specifications</a><a href="https://ronandownes.github.io/lojcmaths/">My Junior Cycle Maths page</a></div></nav>
+  <main><p class="eyebrow">My quick guides</p><h1>Learning outcomes</h1>
+    <p class="intro">Search your working versions, open one subject, and copy its text into a conversation. Each guide links to the official original specification. The Higher-Level Leaving Certificate Maths version includes the common Ordinary-Level outcomes.</p>
+    <nav class="jump" aria-label="Jump to a guide">
+<a href="#jc-maths">My Junior Cycle Mathematics</a>
+<a href="#lc-maths-ol">My Leaving Certificate Mathematics · Ordinary Level</a>
+<a href="#lc-maths-hl">My Leaving Certificate Mathematics · Higher Level</a>
+<a href="#lc-maths-fl">My Leaving Certificate Mathematics · Foundation Level</a>
+<a href="#lc-physics">My Leaving Certificate Physics</a>
+<a href="#jc-science">My Junior Cycle Science</a>
+<a href="#lc-applied-maths">Leaving Certificate Applied Mathematics</a>
+<a href="#lc-computer-science">Leaving Certificate Computer Science</a>
+    </nav><div class="searchbar"><label for="guide-search"><strong>Search all guides</strong></label><input id="guide-search" type="search" placeholder="Try GT3, sequences, forces, or a code" autocomplete="off"><span id="search-status" aria-live="polite"></span></div><div class="guide-list">
+      <details class="guide" id="jc-maths"><summary><span class="guide-title">My Junior Cycle Mathematics</span><span class="badge">My version · Version 5</span><span class="badge">Ordinary and Higher Level</span></summary><div class="guide-body"><p class="guide-meta">Retypeset from the official Junior Cycle Mathematics specification, pages 13–20. Higher-Level outcomes are identified in the source document.</p><div class="guide-actions"><button type="button" data-copy="text-jc-maths">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_JC_Maths_v5.pdf">Download my PDF</a><a href="https://ronandownes.github.io/lojcmaths/">Open the dedicated Junior Cycle page</a><a href="JC_Mathematics_Specification_Optimized.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-jc-maths">JUNIOR CYCLE MATHEMATICS — LEARNING OUTCOMES, SOURCE PAGES 13–20
+
+
+
+Expectations for Students
+Source: Junior Cycle Mathematics specification, printed pages 13–20.
+Expectations for students is an umbrella term that links learning outcomes with
+annotated examples of student work in the subject specification. When teachers,
+students or parents looking at the online specification scroll over the learning outcomes,
+a link will sometimes be available to examples of work associated with a specific learning
+outcome or with a group of learning outcomes. The examples of student work will have
+been selected to illustrate expectations and will have been annotated by teachers and
+will be made available alongside this specification. The examples will include work that
+is:
+ • exceptional
+ • above expectations
+ • in line with expectations.
+The purpose of the examples of student work is to show the extent to which the learning
+outcomes are being realised in actual cases.
+
+
+Learning outcomes
+Learning outcomes are statements that describe what knowledge, understanding, skills
+and values students should be able to demonstrate having studied mathematics in
+junior cycle. Junior cycle mathematics is offered at Ordinary and Higher level. The
+majority of the learning outcomes set out in the following tables apply to all students.
+Additional learning outcomes for those students who take the Higher-level mathematics
+examination are highlighted in bold. As set out here the learning outcomes represent
+outcomes for students at the end of their three years of study. The specification stresses
+that the learning outcomes are for three years and therefore the learning outcomes
+focused on at a point in time will not have been ‘completed’, but will continue to
+support students’ learning of mathematics up to the end of junior cycle.
+The outcomes are numbered within each strand. The numbering is intended to support
+teacher planning in the first instance and does not imply any hierarchy of importance
+across the outcomes themselves. The examples of student work linked to learning
+outcomes will offer commentary and insights that support different standards of student
+work.
+
+————————————————————————————————
+
+Unifying strand
+Students should be able to:
+
+U.1      Building blocks. Recall and demonstrate understanding of the fundamental
+         concepts and procedures that underpin each strand.
+U.2      Building blocks. Apply the procedures associated with each strand accurately,
+         effectively, and appropriately.
+U.3      Building blocks. Recognise that equality is a relationship in which two mathe-
+         matical expressions have the same value.
+U.4      Representation. Represent a mathematical situation in a variety of different
+         ways, including: numerically, algebraically, graphically, physically, in words;
+         and to interpret, analyse, and compare such representations.
+U.5      Connections. Make connections within and between strands.
+U.6      Connections. Make connections between mathematics and the real world.
+U.7      Problem solving. Make sense of a given problem, and if necessary mathematise
+         a situation.
+U.8      Problem solving. Apply their knowledge and skills to solve a problem, including
+         decomposing it into manageable parts and/or simplifying it using appropriate
+         assumptions.
+U.9      Problem solving. Interpret their solution to a problem in terms of the original
+         question.
+U.10     Problem solving. Evaluate different possible solutions to a problem, includ-
+         ing evaluating the reasonableness of the solutions, and exploring possible
+         improvements and/or limitations of the solutions (if any).
+U.11     Generalisation and proof. Generate general mathematical statements or con-
+         jectures based on specific instances.
+U.12     Generalisation and proof. Generate and evaluate mathematical arguments and
+         proofs.
+U.13     Communication. Communicate mathematics effectively: justify their reasoning,
+         interpret their results, explain their conclusions, and use the language and
+         notation of mathematics to express mathematical ideas precisely.
+
+————————————————————————————————
+
+Number strand
+Students should be able to:
+
+N.1      Investigate the representation of numbers and arithmetic operations so that
+         they can:
+           a. represent the operations of addition, subtraction, multiplication, and divi-
+              sion in N, Z, and Q using models including the number line, decomposition,
+              and accumulating groups of equal size
+           b. perform the operations of addition, subtraction, multiplication, and divi-
+              sion and understand the relationship between these operations and the
+              properties: commutative, associative and distributive in N, Z, and Q and
+              in R \ Q, including operating on surds
+           c. explore numbers written as ab (in index form) so that they can:
+                 I. flexibly translate between whole numbers and index representation
+                    of numbers
+                                                                                p
+                II. use and apply generalisations such as ap aq = ap+q ; aaq = ap−q ; (ap )q =
+                                          √                                      √
+                    apq ; and n1/2 = n, for a ∈ Z, and p, q, p − q, n ∈ N; and for
+                          √
+                    a, b, n ∈ R, and p, q ∈ Q
+                                                                                             √
+               III. use and apply generalisations such as a0 = 1; ap/q = q ap =
+                     √                                                    r
+                    ( q a)p ; a−r = a1r ; (ab)r = ar br ; and ( ab )r = abr , for a, b ∈ R; p, q ∈ Z;
+                    and r ∈ Q
+               IV. generalise numerical relationships involving operations involving num-
+                   bers written in index form
+                V. correctly use the order of arithmetic and index operations including
+                   the use of brackets
+           d. calculate and interpret factors (including the highest common factor),
+              multiples (including the lowest common multiple), and prime numbers
+           e. present numerical answers to the degree of accuracy specified, for example,
+              correct to the nearest hundred, to two decimal places, or to three significant
+              figures
+           f. convert the number p in decimal form to the form a×10n , where 1 ≤ a &lt; 10,
+              n ∈ Z, p ∈ Q, and p ≥ 1 and 0 &lt; p &lt; 1
+N.2      Investigate equivalent representations of rational numbers so that they can:
+           a. flexibly convert between fractions, decimals, and percentages
+           b. use and understand ratio and proportion
+           c. solve money-related problems including those involving bills, VAT, profit or
+
+————————————————————————————————
+
+loss, % profit or loss (on the cost price), cost price, selling price, compound
+              interest for not more than 3 years, income tax (standard rate only), net
+              pay (including other deductions of specified amounts), value for money
+              calculations and judgements, mark up (profit as a % of cost price),
+              margin (profit as a % of selling price), compound interest, income
+              tax and net pay (including other deductions)
+N.3      Investigate situations involving proportionality so that they can:
+           a. use absolute and relative comparison where appropriate
+           b. solve problems involving proportionality including those involving currency
+              conversion and those involving average speed, distance, and time
+N.4      Analyse numerical patterns in different ways, including making out tables and
+         graphs, and continue such patterns.
+N.5      Explore the concept of a set so that they can:
+           a. understand the concept of a set as a well-defined collection of elements, and
+              that set equality is a relationship where two sets have the same elements
+           b. define sets by listing their elements, if finite (including in a 2-set or 3-set
+              Venn diagram), or by generating rules that define them
+           c. use and understand suitable set notation and terminology, including null
+              set, ∅, subset, ⊆, complement, element, ∈, universal set, cardinal number,
+              #, intersection, ∩, union, ∪, set difference, \, N, Z, Q, R, and R \ Q
+           d. perform the operations of intersection and union on 2 sets and on 3 sets,
+              set difference, and complement, including the use of brackets to define the
+              order of operations
+           e. investigate whether the set operations of intersection, union, and
+              difference are commutative and/or associative
+
+————————————————————————————————
+
+Geometry and trigonometry strand
+Students should be able to:
+
+GT.1     Calculate, interpret, and apply units of measure and time.
+GT.2     Investigate 2D shapes and 3D solids so that they can:
+           a. draw and interpret scaled diagrams
+           b. draw and interpret nets of rectangular solids, prisms (polygonal bases),
+              cylinders
+           c. find the perimeter and area of plane figures made from combinations of
+              discs, triangles, and rectangles, including relevant operations involving pi
+           d. find the volume of rectangular solids, cylinders, triangular-based prisms,
+              spheres, and combinations of these, including relevant operations involving
+              pi
+           e. find the surface area and curved surface area (as appropriate) of
+              rectangular solids, cylinders, triangular-based prisms, spheres, and
+              combinations of these
+GT.3     Investigate the concept of proof through their engagement with geometry so
+         that they can:
+           a. perform constructions 1 to 15 in Geometry for Post-Primary School Math-
+              ematics (constructions 3 and 7 at HL only)
+           b. recall and use the concepts, axioms, theorems, corollaries and converses,
+              specified in Geometry for Post-Primary School Mathematics (section 9 for
+              OL and section 10 for HL)
+                 I. axioms 1, 2, 3, 4 and 5
+                II. theorems 1, 2, 3, 4, 5, 6, 9, 10, 13, 14, 15 and 11, 12, 19, and
+                    appropriate converses, including relevant operations involving square
+                    roots
+               III. corollaries 3, 4 and 1, 2, 5 and appropriate converses
+           c. use and explain the terms: theorem, proof, axiom, corollary, converse,
+              and implies
+           d. create and evaluate proofs of geometrical propositions
+           e. display understanding of the proofs of theorems 1, 2, 3, 4, 5, 6, 9, 10, 14,
+              15, and 13, 19; and of corollaries 3, 4, and 1, 2, 5 (full formal proofs are
+              not examinable)
+GT.4     Evaluate and use trigonometric ratios (sin, cos, and tan, defined in terms of
+
+————————————————————————————————
+
+right-angled triangles) and their inverses, involving angles between 0◦ and 90◦
+         at integer values and in decimal form.
+GT.5     Investigate properties of points, lines and line segments in the co-ordinate
+         plane so that they can:
+           a. find and interpret: distance, midpoint, slope, point of intersection, and
+              slopes of parallel and perpendicular lines
+           b. draw graphs of line segments and interpret such graphs in context, including
+              discussing the rate of change (slope) and the y intercept
+           c. find and interpret the equation of a line in the form y = mx + c; y − y1 =
+              m(x − x1 ); and ax + by + c = 0 (for a, b, c, m, x1 , y1 ∈ Q); including finding
+              the slope, the y intercept, and other points on the line
+GT.6     Investigate transformations of simple objects so that they can:
+           a. recognise and draw the image of points and objects under translation,
+              central symmetry, axial symmetry, and rotation
+           b. draw the axes of symmetry in shapes
+
+————————————————————————————————
+
+Algebra and functions strand
+Students should be able to:
+
+AF.1     Investigate patterns and relationships (linear, quadratic, doubling and tripling)
+         in number, spatial patterns and real-world phenomena involving change so
+         that they can:
+           a. represent these patterns and relationships in tables and graphs
+           b. generate a generalised expression for linear and quadratic patterns
+              in words and algebraic expressions and fluently convert between each
+              representation
+           c. categorise patterns as linear, non-linear, quadratic, and exponential
+              (doubling and tripling) using their defining characteristics as they
+              appear in the different representations
+AF.2     Investigate situations in which letters stand for quantities that are variable so
+         that they can:
+           a. generate and interpret expressions in which letters stand for numbers
+           b. find the value of expressions given the value of the variables
+           c. use the concept of equality to generate and interpret equations
+AF.3     Apply the properties of arithmetic operations and factorisation to generate
+         equivalent expressions so that they can develop and use appropriate strategies
+         to:
+           a. add, subtract and simplify
+                 I. linear expressions in one or more variables with coefficients in Q
+               II. quadratic expressions in one variable with coefficients in Z
+                                                 a
+              III. expressions of the form            , where a, b, c ∈ Z
+                                               bx + c
+           b. multiply expressions of the form
+                 I. a(bx+cy +d); a(bx2 +cx+d); and ax(bx2 +cx+d), where a, b, c, d ∈ Z
+                II. (ax + b)(cx + d) and (ax + b)(cx2 + dx + e), where a, b, c, d, e ∈ Z
+           c. divide quadratic and cubic expressions by linear expressions, where all
+              coefficients are integers and there is no remainder
+           d. flexibly convert between the factorised and expanded forms of algebraic
+              expressions of the form:
+                 I. axy, where a ∈ Z
+                II. axy + byz, where a, b ∈ Z
+
+————————————————————————————————
+
+III. sx − ty + tx − sy, where s, t ∈ Z
+               IV. dx2 + bx; x2 + bx + c; and ax2 + bx + c, where b, c, d ∈ Z and a ∈ N
+                V. x2 − a2 and a2 x2 − b2 y 2 , where a, b ∈ Z
+AF.4     Select and use suitable strategies (graphic, numeric, algebraic, trial and im-
+         provement, working backwards) for finding solutions to:
+           a. linear equations in one variable with coefficients in Q and solutions in Z
+              or in Q
+           b. quadratic equations in one variable with coefficients and solutions in Z or
+              coefficients in Q and solutions in R
+           c. simultaneous linear equations in two variables with coefficients and solu-
+              tions in Z or in Q
+           d. linear inequalities in one variable of the form g(x) &lt; k, and graph the
+              solution sets on the number line for x ∈ N, Z, and R
+AF.5     Generate quadratic equations given integer roots.
+AF.6     Apply the relationship between operations and an understanding of
+         the order of operations including brackets and exponents to change
+         the subject of a formula.
+AF.7     Investigate functions so that they can:
+           a. demonstrate understanding of the concept of a function
+           b. represent and interpret functions in different ways—graphically (for x ∈ N,
+              Z, and R, [continuous functions only], as appropriate), diagrammatically,
+              in words, and algebraically—using the language and notation of functions
+              (domain, range, co-domain, f (x) =, f : x 7→, and y =) (drawing the
+              graph of a function given its algebraic expression is limited to linear and
+              quadratic functions at OL)
+           c. use graphical methods to find and interpret approximate solutions of
+              equations such as f (x) = g(x) and approximate solution sets of
+              inequalities such as f (x) &lt; g(x)
+           d. make connections between the shape of a graph and the story of a phe-
+              nomenon, including identifying and interpreting maximum and minimum
+              points
+
+————————————————————————————————
+
+Statistics and probability strand
+Students should be able to:
+
+SP.1     Investigate the outcomes of experiments so that they can:
+           a. generate a sample space for an experiment in a systematic way, including
+              tree diagrams for successive events and two-way tables for independent
+              events
+           b. use the fundamental principle of counting to solve authentic problems
+SP.2     Investigate random events so that they can:
+           a. demonstrate understanding that probability is a measure on a scale of 0–1
+              of how likely an event (including an everyday event) is to occur
+           b. use the principle that, in the case of equally likely outcomes, the probability
+              of an event is given by the number of outcomes of interest divided by the
+              total number of outcomes
+           c. use relative frequency as an estimate of the probability of an event, given
+              experimental data, and recognise that increasing the number of times an
+              experiment is repeated generally leads to progressively better estimates of
+              its theoretical probability
+SP.3     Carry out a statistical investigation which includes the ability to:
+           a. generate a statistical question
+           b. plan and implement a method to generate and/or source unbiased, repre-
+              sentative data, and present this data in a frequency table
+           c. classify data (categorical, numerical)
+           d. select, draw and interpret appropriate graphical displays of univariate data,
+              including pie charts, bar charts, line plots, histograms (equal intervals),
+              ordered stem and leaf plots, and ordered back-to-back stem and leaf
+              plots
+           e. select, calculate and interpret appropriate summary statistics to describe
+              aspects of univariate data. Central tendency: mean (including of a
+              grouped frequency distribution), median, mode. Variability: range
+           f. evaluate the effectiveness of different graphical displays in representing
+              data
+           g. discuss misconceptions and misuses of statistics
+           h. discuss the assumptions and limitations of conclusions drawn from sample
+              data or graphical/numerical summaries of data</pre></div></details>
+      <details class="guide" id="lc-maths-ol"><summary><span class="guide-title">My Leaving Certificate Mathematics · Ordinary Level</span><span class="badge">My version · Version 6</span><span class="badge">Ordinary Level</span></summary><div class="guide-body"><p class="guide-meta">Four-strand text from the supplied 2015 examination syllabus; official topic codes are retained.</p><div class="guide-actions"><button type="button" data-copy="text-lc-maths-ol">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_LC_Maths_OL_v6.pdf">Download my PDF</a><a href="https://github.com/ronandownes/lolcolmaths">Editable LaTeX source on GitHub</a><a href="LC_Maths_syllabus_LC-Optimized.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-lc-maths-ol">LO_LC_Maths_OL_v6
+Source: 2015 syllabus; original topic codes retained.
+
+N1 Number systems (3.1; pp. 29, 31)
+– recognise irrational numbers and
+appreciate that R ≠ Q
+– work with irrational numbers
+– revisit the operations of addition,
+multiplication, subtraction and division
+in the following domains:
+• N of natural numbers
+• Z of integers
+• Q of rational numbers
+• R of real numbers
+and represent these numbers on a
+number line
+– investigate the operations of addition,
+multiplication, subtraction and
+division with complex numbers C in
+rectangular form $a+ib$
+– illustrate complex numbers on an
+Argand diagram
+– interpret the modulus as distance from
+the origin on an Argand diagram and
+calculate the complex conjugate
+– develop decimals as special equivalent
+fractions strengthening the connection
+between these numbers and fraction
+and place-value understanding
+– consolidate their understanding of
+factors, multiples, prime numbers in N
+– express numbers in terms of their
+prime factors
+– appreciate the order of operations,
+including brackets
+– express non-zero positive rational
+numbers in the form
+$a\times10^n$, where n ∈ Z and 1 ≤ a &lt; 10
+and perform arithmetic operations on
+numbers in this form
+– appreciate that processes can generate
+sequences of numbers or objects
+– investigate patterns among these
+sequences
+– use patterns to continue the sequence
+– generalise and explain patterns and
+relationships in algebraic form
+– recognise whether a sequence is
+arithmetic, geometric or neither
+– find the sum to n terms of an arithmetic
+series
+
+N2 Indices (3.2; p. 31)
+– solve problems using the rules for indices (where $a,b\in\mathbb R;\ p,q\in\mathbb Q;\ a^p,a^q\in\mathbb Q;\ a,b\ne0$):
+• $a^pa^q=a^{p+q}$
+• $\frac{a^p}{a^q}=a^{p-q}$
+• $a^0=1$
+• $(a^p)^q=a^{pq}$
+• $a^{1/q}=\sqrt[q]{a},\quad q\in\mathbb Z,\ q\ne0,\ a&gt;0$
+• $a^{p/q}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p,\quad p,q\in\mathbb Z,\ q\ne0,\ a&gt;0$
+• $a^{-p}=\frac1{a^p}$
+• $(ab)^p=a^pb^p$
+• $(\frac ab)^p=\frac{a^p}{b^p}$
+
+N3 Arithmetic (3.3; p. 33)
+– check a result by considering whether
+it is of the right order of magnitude
+and by working the problem
+backwards; round off a result
+– accumulate error (by addition or
+subtraction only)
+– make and justify estimates and
+approximations of calculations;
+calculate percentage error and
+tolerance
+– calculate average rates of change (with
+respect to time)
+– solve problems that involve
+• calculating cost price, selling price,
+loss, discount, mark up (profit as a
+% of cost price), margin (profit as a
+% of selling price)
+• compound interest, depreciation
+(reducing balance method), income
+tax and net pay (including other
+deductions)
+• costing: materials, labour and
+wastage
+• metric system; change of units;
+everyday imperial units (conversion
+factors provided for imperial units)
+– make estimates of measures in the
+physical world around them
+
+N4 Length, area and volume (3.4; p. 33)
+– investigate the nets of prisms,
+cylinders and cones
+– solve problems involving the length of
+the perimeter and the area of plane
+figures: disc, triangle, rectangle,
+square, parallelogram, trapezium,
+sectors of discs, and figures made
+from combinations of these
+– solve problems involving surface area
+and volume of the following solid
+figures: rectangular block, cylinder,
+right cone, triangular-based prism
+(right angle, isosceles and equilateral),
+sphere, hemisphere, and solids made
+from combinations of these
+– use the trapezoidal rule to approximate
+area
+
+GT1 Synthetic geometry (2.1; p. 25)
+– perform constructions 16-21
+(see Geometry for Post-primary School
+Mathematics)
+– use the following terms related to logic
+and deductive reasoning: theorem,
+proof, axiom, corollary, converse,
+implies
+– investigate theorems 7, 8, 11, 12, 13,
+16, 17, 18, 20, 21 and corollary 6
+(see Geometry for Post-primary School
+Mathematics) and use them to solve
+problems
+
+GT2 Co-ordinate geometry (2.2; p. 25)
+– use slopes to show that two lines are
+• parallel
+• perpendicular
+– recognise the fact that the relationship
+ax + by + c = 0 is linear
+– solve problems involving slopes of
+lines
+– calculate the area of a triangle
+– recognise that $(x-h)^2+(y-k)^2=r^2$
+represents the relationship between
+the x and y co-ordinates of points on a
+circle with centre (h, k) and radius r
+– solve problems involving a line and a
+circle with centre (0, 0)
+
+GT3 Trigonometry (2.3; p. 25)
+– use of the theorem of Pythagoras to
+solve problems (2D only)
+– use trigonometry to calculate the area
+of a triangle
+– solve problems using the sine and
+cosine rules (2D)
+– define $\sin\theta$ and $\cos\theta$ for all values of θ
+– define $\tan\theta$
+– solve problems involving the area of a
+sector of a circle and the length of an
+arc
+– work with trigonometric ratios in surd
+form
+
+GT4 Transformation geometry, enlargements (2.4; p. 25)
+– investigate enlargements and their
+effect on area, paying attention to
+• centre of enlargement
+• scale factor k
+where 0&lt;k&lt;1, k&gt;1 k ∈ Q
+– solve problems involving enlargements
+
+AF1 Expressions (4.1; p. 37)
+– evaluate expressions given the value of
+the variables
+– expand and re-group expressions
+– factorise expressions of order 2
+– add and subtract expressions of the
+form
+• $(ax+by+c)\pm\cdots\pm(dx+ey+f)$
+• $(ax^2+bx+c)\pm\cdots\pm(dx^2+ex+f)$
+where a,b,c,d,e,f ∈ Z
+• $\frac{a}{bx+c}\pm\frac{p}{qx+r}$
+where a,b,c,p,q,r ∈ Z
+– use the associative and distributive
+properties to simplify expressions of
+the form
+• $a(bx\pm cy\pm d)\pm\cdots\pm e(fx\pm gy\pm h)$
+where a, b, c, d, e, f, g, h ∈ Z
+• $(x\pm y)(w\pm z)$
+– rearrange formulae
+
+AF2 Solving equations (4.2; p. 39)
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to equations of the form:
+• f(x) = g(x), with f(x) = ax+b,
+g(x) = cx+d
+where a, b, c, d ∈ Q
+• f(x) = g(x)
+with $f(x)=\frac{a}{bx+c}\pm\frac{p}{qx+r};\quad g(x)=\frac ef$ where a, b, c, e, f, p, q, r ∈ Z
+• f(x) = k with f(x) = $ax^2+bx+c$ (and not
+necessarily factorisable) where a, b, c ∈ Q
+and interpret the results
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to
+• simultaneous linear equations with two
+unknowns and interpret the results
+• one linear equation and one equation of
+order 2 with two unknowns (restricted to the
+case where either the coefficient of x or the
+coefficient of y is ± 1 in the linear equation)
+and interpret the results
+– form quadratic equations given whole number
+roots
+
+AF3 Inequalities (4.3; p. 39)
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to inequalities of the form:
+• g(x) ≤ k, g(x) ≥ k,
+• g(x) &lt; k, g(x) &gt; k,
+where g(x) = ax + b and a, b, k ∈ Q
+
+AF4 Complex Numbers (4.4; p. 39)
+See strand 3, section 3.1
+
+AF5 Functions (5.1; p. 43)
+– recognise that a function assigns a
+unique output to a given input
+– form composite functions
+– graph functions of the form
+• ax+b where a,b ∈ Q, x ∈ R
+• $ax^2+bx+c$
+where a, b, c ∈ Z , x ∈ R
+• $ax^3+bx^2+cx+d$
+where a,b,c,d ∈ Z, x ∈ R
+• $ab^x$ where a ∈ N, b, x ∈ R
+– interpret equations of the form
+f(x) = g(x) as a comparison of the
+above functions
+– use graphical methods to find
+approximate solutions to
+• f(x) = 0
+• f(x) = k
+• f(x) = g(x)
+where f(x) and g(x) are of the above
+form, or where graphs of f(x) and g(x)
+are provided
+– investigate the concept of the limit of a
+function
+
+AF6 Calculus (5.2; p. 43)
+– find first and second derivatives of
+linear, quadratic and cubic functions
+by rule
+– associate derivatives with slopes and
+tangent lines
+– apply differentiation to
+• rates of change
+• maxima and minima
+• curve sketching
+
+SP1 Counting (1.1; p. 17)
+– count the arrangements of n distinct
+objects (n!)
+– count the number of ways of arranging r
+objects from n distinct objects
+
+SP2 Concepts of probability (1.2; p. 17)
+– use set theory to discuss experiments,
+outcomes, sample spaces
+– discuss basic rules of probability (AND/
+OR, mutually exclusive) through the use of
+Venn diagrams
+– calculate expected value and understand
+that this does not need to be one of the
+outcomes
+– recognise the role of expected value in
+decision making and explore the issue of
+fair games
+
+SP3 Outcomes of random processes (1.3; p. 17)
+– find the probability that two independent
+events both occur
+– apply an understanding of Bernoulli trials∗
+– solve problems involving up to 3 Bernoulli
+trials
+– calculate the probability that the 1st
+success occurs on the nth Bernoulli trial
+where n is specified
+
+SP4 Statistical reasoning with an aim to becoming a statistically aware consumer (1.4; p. 17)
+– discuss populations and samples
+– decide to what extent conclusions can be
+generalised
+– work with different types of bivariate
+data
+
+SP5 Finding, collecting and organising data (1.5; p. 19)
+– select a sample (Simple Random
+Sample)
+– recognise the importance of
+representativeness so as to avoid
+biased samples
+– discuss different types of studies:
+sample surveys, observational studies
+and designed experiments
+– design a plan and collect data on the
+basis of above knowledge
+
+SP6 Representing data graphically and numerically (1.6; p. 19)
+Graphical
+– describe the sample (both univariate
+and bivariate data) by selecting
+appropriate graphical or numerical
+methods
+– explore the distribution of data,
+including concepts of symmetry and
+skewness
+– compare data sets using appropriate
+displays including back-to-back stem
+and leaf plots
+– determine the relationship between
+variables using scatterplots
+– recognise that correlation is a value
+from -1 to +1 and that it measures
+the extent of the linear relationship
+between two variables
+– match correlation coefficient values to
+appropriate scatterplots
+– understand that correlation does not
+imply causality
+Numerical
+– recognise standard deviation and
+interquartile range as measures of
+variability
+– use a calculator to calculate standard
+deviation
+– find quartiles and the interquartile
+range
+– use the interquartile range
+appropriately when analysing data
+– recognise the existence of outliers
+
+SP7 Analysing, interpreting and drawing inferences from data (1.7; p. 21)
+– recognise how sampling variability
+influences the use of sample
+information to make statements about
+the population
+– use appropriate tools to describe
+variability drawing inferences about
+the population from the sample
+– interpret the analysis and relate the
+interpretation to the original question
+– interpret a histogram in terms of
+distribution of data
+– make decisions based on the
+empirical rule
+– recognise the concept of a hypothesis
+test
+– calculate the margin of error ($\frac{1}{\sqrt{n}}$) for a
+population proportion*
+– conduct a hypothesis test on a
+population proportion using the margin
+of error</pre></div></details>
+      <details class="guide" id="lc-maths-hl"><summary><span class="guide-title">My Leaving Certificate Mathematics · Higher Level</span><span class="badge">My version · Version 6</span><span class="badge">Higher Level · includes the common Ordinary-Level outcomes</span></summary><div class="guide-body"><p class="guide-meta">The Higher-Level document includes the common outcomes and then identifies the additional Higher-Level outcomes.</p><div class="guide-actions"><button type="button" data-copy="text-lc-maths-hl">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_LC_Maths_HL_v6.pdf">Download my PDF</a><a href="LC_Maths_syllabus_LC-Optimized.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-lc-maths-hl">LO_LC_Maths_HL_v6
+Source: 2015 syllabus; original topic codes retained.
+
+N1 Number systems (3.1; pp. 29, 31)
+– recognise irrational numbers and
+appreciate that R ≠ Q
+– work with irrational numbers
+– revisit the operations of addition,
+multiplication, subtraction and division
+in the following domains:
+• N of natural numbers
+• Z of integers
+• Q of rational numbers
+• R of real numbers
+and represent these numbers on a
+number line
+– investigate the operations of addition,
+multiplication, subtraction and
+division with complex numbers C in
+rectangular form $a+ib$
+– illustrate complex numbers on an
+Argand diagram
+– interpret the modulus as distance from
+the origin on an Argand diagram and
+calculate the complex conjugate
+– develop decimals as special equivalent
+fractions strengthening the connection
+between these numbers and fraction
+and place-value understanding
+– consolidate their understanding of
+factors, multiples, prime numbers in N
+– express numbers in terms of their
+prime factors
+– appreciate the order of operations,
+including brackets
+– express non-zero positive rational
+numbers in the form
+$a\times10^n$, where n ∈ Z and 1 ≤ a &lt; 10
+and perform arithmetic operations on
+numbers in this form
+– appreciate that processes can generate
+sequences of numbers or objects
+– investigate patterns among these
+sequences
+– use patterns to continue the sequence
+– generalise and explain patterns and
+relationships in algebraic form
+– recognise whether a sequence is
+arithmetic, geometric or neither
+– find the sum to n terms of an arithmetic
+series
+
+Additional Higher Level outcomes:
+– geometrically construct $\sqrt{2}$ and $\sqrt{3}$
+– prove that $\sqrt{2}$ is not rational
+– calculate conjugates of sums and
+products of complex numbers
+– verify and justify formulae from
+number patterns
+– investigate geometric sequences and
+series
+– prove by induction
+• simple identities such as the sum of
+the first n natural numbers and the
+sum of a finite geometric series
+• simple inequalities such as
+$n!&gt;2^n,\ 2^n\ge n^2\ (n\ge4)$
+$(1+x)^n\ge1+nx\ (x&gt;-1)$
+• factorisation results such as 3 is a
+factor of $4^n-1$
+– apply the rules for sums, products,
+quotients of limits
+– find by inspection the limits of
+sequences such as
+$\lim_{n\to\infty}\frac{n}{n+1};\quad\lim_{n\to\infty}r^n,\ |r|&lt;1$
+– solve problems involving finite and
+infinite geometric series including
+applications such as recurring
+decimals and financial applications,
+e.g. deriving the formula for a
+mortgage repayment
+– derive the formula for the sum
+to infinity of geometric series by
+considering the limit of a sequence of
+partial sums
+
+
+N2 Indices (3.2; p. 31)
+– solve problems using the rules for indices (where $a,b\in\mathbb R;\ p,q\in\mathbb Q;\ a^p,a^q\in\mathbb Q;\ a,b\ne0$):
+• $a^pa^q=a^{p+q}$
+• $\frac{a^p}{a^q}=a^{p-q}$
+• $a^0=1$
+• $(a^p)^q=a^{pq}$
+• $a^{1/q}=\sqrt[q]{a},\quad q\in\mathbb Z,\ q\ne0,\ a&gt;0$
+• $a^{p/q}=\sqrt[q]{a^p}=(\sqrt[q]{a})^p,\quad p,q\in\mathbb Z,\ q\ne0,\ a&gt;0$
+• $a^{-p}=\frac1{a^p}$
+• $(ab)^p=a^pb^p$
+• $(\frac ab)^p=\frac{a^p}{b^p}$
+
+Additional Higher Level outcomes:
+– solve problems using the rules of logarithms
+• $\log_a(xy)=\log_a x+\log_a y$
+• $\log_a(\frac xy)=\log_a x-\log_a y$
+• $\log_a x^q=q\log_a x$
+• $\log_a a=1\quad\text{and}\quad\log_a1=0$
+• $\log_a x=\frac{\log_b x}{\log_b a}$
+
+N3 Arithmetic (3.3; p. 33)
+– check a result by considering whether
+it is of the right order of magnitude
+and by working the problem
+backwards; round off a result
+– accumulate error (by addition or
+subtraction only)
+– make and justify estimates and
+approximations of calculations;
+calculate percentage error and
+tolerance
+– calculate average rates of change (with
+respect to time)
+– solve problems that involve
+• calculating cost price, selling price,
+loss, discount, mark up (profit as a
+% of cost price), margin (profit as a
+% of selling price)
+• compound interest, depreciation
+(reducing balance method), income
+tax and net pay (including other
+deductions)
+• costing: materials, labour and
+wastage
+• metric system; change of units;
+everyday imperial units (conversion
+factors provided for imperial units)
+– make estimates of measures in the
+physical world around them
+
+Additional Higher Level outcomes:
+– use present value when solving
+problems involving loan repayments
+and investments
+
+N4 Length, area and volume (3.4; p. 33)
+– investigate the nets of prisms,
+cylinders and cones
+– solve problems involving the length of
+the perimeter and the area of plane
+figures: disc, triangle, rectangle,
+square, parallelogram, trapezium,
+sectors of discs, and figures made
+from combinations of these
+– solve problems involving surface area
+and volume of the following solid
+figures: rectangular block, cylinder,
+right cone, triangular-based prism
+(right angle, isosceles and equilateral),
+sphere, hemisphere, and solids made
+from combinations of these
+– use the trapezoidal rule to approximate
+area
+
+GT1 Synthetic geometry (2.1; p. 25)
+– perform constructions 16-21
+(see Geometry for Post-primary School
+Mathematics)
+– use the following terms related to logic
+and deductive reasoning: theorem,
+proof, axiom, corollary, converse,
+implies
+– investigate theorems 7, 8, 11, 12, 13,
+16, 17, 18, 20, 21 and corollary 6
+(see Geometry for Post-primary School
+Mathematics) and use them to solve
+problems
+
+Additional Higher Level outcomes:
+– perform construction 22 (see
+Geometry for Post-primary School
+Mathematics)
+– use the following terms related to logic
+and deductive reasoning: is equivalent
+to, if and only if, proof by contradiction
+– prove theorems 11,12,13, concerning
+ratios (see Geometry for Post-primary
+School Mathematics), which lay the
+proper foundation for the proof of
+the theorem of Pythagoras studied at
+junior cycle
+
+GT2 Co-ordinate geometry (2.2; p. 25)
+– use slopes to show that two lines are
+• parallel
+• perpendicular
+– recognise the fact that the relationship
+ax + by + c = 0 is linear
+– solve problems involving slopes of
+lines
+– calculate the area of a triangle
+– recognise that $(x-h)^2+(y-k)^2=r^2$
+represents the relationship between
+the x and y co-ordinates of points on a
+circle with centre (h, k) and radius r
+– solve problems involving a line and a
+circle with centre (0, 0)
+
+Additional Higher Level outcomes:
+– solve problems involving
+• the perpendicular distance from a
+point to a line
+• the angle between two lines
+– divide a line segment internally in a
+given ratio m: n
+– recognise that $x^2+y^2+2gx+2fy+c=0$
+represents the relationship between
+the x and y co-ordinates of points on
+a circle with centre (-g,-f) and radius r
+where $r=\sqrt{g^2+f^2-c}$
+– solve problems involving a line and a
+circle
+
+GT3 Trigonometry (2.3; p. 25)
+– use of the theorem of Pythagoras to
+solve problems (2D only)
+– use trigonometry to calculate the area
+of a triangle
+– solve problems using the sine and
+cosine rules (2D)
+– define $\sin\theta$ and $\cos\theta$ for all values of θ
+– define $\tan\theta$
+– solve problems involving the area of a
+sector of a circle and the length of an
+arc
+– work with trigonometric ratios in surd
+form
+
+Additional Higher Level outcomes:
+– use trigonometry to solve problems
+in 3D
+– graph the trigonometric functions sine,
+cosine, tangent
+– graph trigonometric functions of type
+• $f(\theta)=a+b\sin(c\theta)$
+• $g(\theta)=a+b\cos(c\theta)$
+for a,b,c ∈ R
+– solve trigonometric equations such as
+$\sin(n\theta)=0$ and $\cos(n\theta)=\frac12$ giving all
+solutions
+– use the radian measure of angles
+– derive the trigonometric formulae 1, 2,
+3, 4, 5, 6, 7, 9 (see appendix)
+– apply the trigonometric formulae 1-24
+(see appendix)
+
+GT4 Transformation geometry, enlargements (2.4; p. 25)
+– investigate enlargements and their
+effect on area, paying attention to
+• centre of enlargement
+• scale factor k
+where 0&lt;k&lt;1, k&gt;1 k ∈ Q
+– solve problems involving enlargements
+
+AF1 Expressions (4.1; p. 37)
+– evaluate expressions given the value of
+the variables
+– expand and re-group expressions
+– factorise expressions of order 2
+– add and subtract expressions of the
+form
+• $(ax+by+c)\pm\cdots\pm(dx+ey+f)$
+• $(ax^2+bx+c)\pm\cdots\pm(dx^2+ex+f)$
+where a,b,c,d,e,f ∈ Z
+• $\frac{a}{bx+c}\pm\frac{p}{qx+r}$
+where a,b,c,p,q,r ∈ Z
+– use the associative and distributive
+properties to simplify expressions of
+the form
+• $a(bx\pm cy\pm d)\pm\cdots\pm e(fx\pm gy\pm h)$
+where a, b, c, d, e, f, g, h ∈ Z
+• $(x\pm y)(w\pm z)$
+– rearrange formulae
+
+Additional Higher Level outcomes:
+– perform the arithmetic operations of
+addition, subtraction, multiplication
+and division on polynomials and
+rational algebraic expressions paying
+attention to the use of brackets and
+surds
+– apply the binomial theorem
+
+AF2 Solving equations (4.2; p. 39)
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to equations of the form:
+• f(x) = g(x), with f(x) = ax+b,
+g(x) = cx+d
+where a, b, c, d ∈ Q
+• f(x) = g(x)
+with $f(x)=\frac{a}{bx+c}\pm\frac{p}{qx+r};\quad g(x)=\frac ef$ where a, b, c, e, f, p, q, r ∈ Z
+• f(x) = k with f(x) = $ax^2+bx+c$ (and not
+necessarily factorisable) where a, b, c ∈ Q
+and interpret the results
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to
+• simultaneous linear equations with two
+unknowns and interpret the results
+• one linear equation and one equation of
+order 2 with two unknowns (restricted to the
+case where either the coefficient of x or the
+coefficient of y is ± 1 in the linear equation)
+and interpret the results
+– form quadratic equations given whole number
+roots
+
+Additional Higher Level outcomes:
+– select and use suitable strategies
+(graphic, numeric, algebraic, mental)
+for finding solutions to equations of the
+form:
+f(x) = g(x)
+with $f(x)=\frac{ax+b}{ex+f}\pm\frac{cx+d}{qx+r};\quad g(x)=k$
+where a, b, c, d, e, f, q, r ∈ Z
+– use the Factor Theorem for
+polynomials
+– select and use suitable strategies
+(graphic, numeric, algebraic and
+mental) for finding solutions to
+• cubic equations with at least one
+integer root
+• simultaneous linear equations with
+three unknowns
+• one linear equation and one
+equation of order 2 with two
+unknowns
+and interpret the results
+
+AF3 Inequalities (4.3; p. 39)
+– select and use suitable strategies (graphic,
+numeric, algebraic, mental) for finding
+solutions to inequalities of the form:
+• g(x) ≤ k, g(x) ≥ k,
+• g(x) &lt; k, g(x) &gt; k,
+where g(x) = ax + b and a, b, k ∈ Q
+
+Additional Higher Level outcomes:
+– use notation | x |
+– select and use suitable strategies
+(graphic, numeric, algebraic, mental)
+for finding solutions to inequalities of
+the form:
+• g(x) ≤ k, g(x) ≥ k;
+• g(x) &lt; k, g(x) &gt; k,
+with $g(x)=ax^2+bx+c$ or $g(x)=\frac{ax+b}{cx+d}$
+and a, b, c, d, k ∈ Q, x ∈ R
+• | x – a | &lt; b, | x – a | &gt; b and
+combinations of these, with
+a, b, ∈ Q, x ∈ R
+
+AF4 Complex Numbers (4.4; p. 39)
+See strand 3, section 3.1
+
+Additional Higher Level outcomes:
+– use the Conjugate Root Theorem to
+find the roots of polynomials
+– work with complex numbers in
+rectangular and polar form to solve
+quadratic and other equations including
+those in the form $z^n=a$, where n ∈ Z
+and $z=r(\cos\theta+i\sin\theta)$
+– use De Moivre’s Theorem
+– prove De Moivre’s Theorem by
+induction for n ∈ N
+– use applications such as nth roots of
+unity, n ∈ N, and identities such as
+$\cos3\theta=4\cos^3\theta-3\cos\theta$
+
+AF5 Functions (5.1; p. 43)
+– recognise that a function assigns a
+unique output to a given input
+– form composite functions
+– graph functions of the form
+• ax+b where a,b ∈ Q, x ∈ R
+• $ax^2+bx+c$
+where a, b, c ∈ Z , x ∈ R
+• $ax^3+bx^2+cx+d$
+where a,b,c,d ∈ Z, x ∈ R
+• $ab^x$ where a ∈ N, b, x ∈ R
+– interpret equations of the form
+f(x) = g(x) as a comparison of the
+above functions
+– use graphical methods to find
+approximate solutions to
+• f(x) = 0
+• f(x) = k
+• f(x) = g(x)
+where f(x) and g(x) are of the above
+form, or where graphs of f(x) and g(x)
+are provided
+– investigate the concept of the limit of a
+function
+
+Additional Higher Level outcomes:
+– recognise surjective, injective and bijective
+functions
+– find the inverse of a bijective function
+– given a graph of a function sketch the graph
+of its inverse
+– express quadratic functions in complete
+square form
+– use the complete square form of a quadratic
+function to
+• find the roots and turning points
+• sketch the function
+– graph functions of the form
+• $ax^2+bx+c$ where a,b,c ∈ Q, x ∈ R
+• $ab^x$ where a, b ∈ R
+• logarithmic
+• exponential
+• trigonometric
+– interpret equations of the form
+f(x) = g(x) as a comparison of the above
+functions
+– informally explore limits and continuity of
+functions
+
+AF6 Calculus (5.2; p. 43)
+– find first and second derivatives of
+linear, quadratic and cubic functions
+by rule
+– associate derivatives with slopes and
+tangent lines
+– apply differentiation to
+• rates of change
+• maxima and minima
+• curve sketching
+
+Additional Higher Level outcomes:
+– differentiate linear and quadratic functions
+from first principles
+– differentiate the following functions
+• polynomial
+• exponential
+• trigonometric
+• rational powers
+• inverse functions
+• logarithms
+– find the derivatives of sums, differences,
+products, quotients and compositions of
+functions of the above form
+– apply the differentiation of above functions to
+solve problems
+– use differentiation to find the slope of a
+tangent to a circle
+– recognise integration as the reverse process of
+differentiation
+– use integration to find the average value of a
+function over an interval
+– integrate sums, differences and constant
+multiples of functions of the form
+• $x^a$ where a ∈ Q
+• $a^x$ where a ∈ R, a&gt;0
+• $\sin(ax)$ where a ∈ R
+• $\cos(ax)$ where a ∈ R
+– determine areas of plane regions bounded by
+polynomial and exponential curves
+
+SP1 Counting (1.1; p. 17)
+– count the arrangements of n distinct
+objects (n!)
+– count the number of ways of arranging r
+objects from n distinct objects
+
+Additional Higher Level outcomes:
+– count the number of ways of selecting r
+objects from n distinct objects
+– compute binomial coefficients
+
+SP2 Concepts of probability (1.2; p. 17)
+– use set theory to discuss experiments,
+outcomes, sample spaces
+– discuss basic rules of probability (AND/
+OR, mutually exclusive) through the use of
+Venn diagrams
+– calculate expected value and understand
+that this does not need to be one of the
+outcomes
+– recognise the role of expected value in
+decision making and explore the issue of
+fair games
+
+Additional Higher Level outcomes:
+– extend their understanding of the basic
+rules of probability (AND/OR, mutually
+exclusive) through the use of formulae
+– Addition Rule:
+P(A ∪ B) = P(A) + P(B) − P(A ∩ B)
+– M ultiplication Rule (Independent Events):
+P(A ∩ B) = P(A) × P(B)
+– Multiplication Rule (General Case):
+P(A ∩ B) = P(A) × P(B | A)
+– solve problems involving sampling, with
+or without replacement
+– appreciate that in general
+P(A | B) ≠ P (B | A)
+– examine the implications of
+P(A | B) ≠ P (B | A) in context
+
+SP3 Outcomes of random processes (1.3; p. 17)
+– find the probability that two independent
+events both occur
+– apply an understanding of Bernoulli trials∗
+– solve problems involving up to 3 Bernoulli
+trials
+– calculate the probability that the 1st
+success occurs on the nth Bernoulli trial
+where n is specified
+
+Additional Higher Level outcomes:
+– solve problems involving calculating the
+probability of k successes in n repeated
+Bernoulli trials (normal approximation not
+required)
+– calculate the probability that the kth
+success occurs on the nth Bernoulli trial
+– use simulations to explore the variability of
+sample statistics from a known population,
+to construct sampling distributions and
+to draw conclusions about the sampling
+distribution of the mean
+– solve problems involving reading
+probabilities from the normal distribution
+tables
+
+SP4 Statistical reasoning with an aim to becoming a statistically aware consumer (1.4; p. 17)
+– discuss populations and samples
+– decide to what extent conclusions can be
+generalised
+– work with different types of bivariate
+data
+
+SP5 Finding, collecting and organising data (1.5; p. 19)
+– select a sample (Simple Random
+Sample)
+– recognise the importance of
+representativeness so as to avoid
+biased samples
+– discuss different types of studies:
+sample surveys, observational studies
+and designed experiments
+– design a plan and collect data on the
+basis of above knowledge
+
+Additional Higher Level outcomes:
+– recognise the importance of
+randomisation and the role of the
+control group in studies
+– recognise biases, limitations and
+ethical issues of each type of study
+– select a sample (stratified, cluster,
+quota – no formulae required, just
+definitions of these)
+– design a plan and collect data on the
+basis of above knowledge
+
+SP6 Representing data graphically and numerically (1.6; p. 19)
+Graphical
+– describe the sample (both univariate
+and bivariate data) by selecting
+appropriate graphical or numerical
+methods
+– explore the distribution of data,
+including concepts of symmetry and
+skewness
+– compare data sets using appropriate
+displays including back-to-back stem
+and leaf plots
+– determine the relationship between
+variables using scatterplots
+– recognise that correlation is a value
+from -1 to +1 and that it measures
+the extent of the linear relationship
+between two variables
+– match correlation coefficient values to
+appropriate scatterplots
+– understand that correlation does not
+imply causality
+Numerical
+– recognise standard deviation and
+interquartile range as measures of
+variability
+– use a calculator to calculate standard
+deviation
+– find quartiles and the interquartile
+range
+– use the interquartile range
+appropriately when analysing data
+– recognise the existence of outliers
+
+Additional Higher Level outcomes:
+Graphical
+– analyse plots of the data to explain
+differences in measures of centre and
+spread
+– draw the line of best fit by eye
+– make predictions based on the line of
+best fit
+– calculate the correlation coefficient by
+calculator
+Numerical
+– recognise the effect of outliers
+– use percentiles to assign relative
+standing
+
+SP7 Analysing, interpreting and drawing inferences from data (1.7; p. 21)
+– recognise how sampling variability
+influences the use of sample
+information to make statements about
+the population
+– use appropriate tools to describe
+variability drawing inferences about
+the population from the sample
+– interpret the analysis and relate the
+interpretation to the original question
+– interpret a histogram in terms of
+distribution of data
+– make decisions based on the
+empirical rule
+– recognise the concept of a hypothesis
+test
+– calculate the margin of error ($\frac{1}{\sqrt{n}}$) for a
+population proportion*
+– conduct a hypothesis test on a
+population proportion using the margin
+of error
+
+Additional Higher Level outcomes:
+– build on the concept of margin of
+error and understand that increased
+confidence level implies wider intervals
+– construct 95% confidence intervals
+for the population mean from a
+large sample and for the population
+proportion, in both cases using z
+tables
+– use sampling distributions as the basis
+for informal inference
+– perform univariate large sample tests
+of the population mean (two-tailed
+z-test only)
+– use and interpret p-values</pre></div></details>
+      <details class="guide" id="lc-maths-fl"><summary><span class="guide-title">My Leaving Certificate Mathematics · Foundation Level</span><span class="badge">My version · Version 6</span><span class="badge">Foundation Level</span></summary><div class="guide-body"><p class="guide-meta">Foundation-Level learning outcomes and descriptors from the supplied 2015 examination syllabus.</p><div class="guide-actions"><button type="button" data-copy="text-lc-maths-fl">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_LC_Maths_FL_v6.pdf">Download my PDF</a><a href="LC_Maths_syllabus_LC-Optimized.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-lc-maths-fl">LO_LC_Maths_FL_v6
+Source: 2015 syllabus; original topic codes retained.
+
+N1 Number systems (3.1; pp. 28, 30)
+N: the set of natural numbers, $\mathbb N=\{1,2,3,4,\ldots\}$. Z: the set of integers, including 0. Q: the set of rational numbers. Number: they develop a unified understanding of number, recognising fractions, decimals (that have a finite or a repeating decimal representation), and percentages as different representations of rational numbers. Addition, subtraction, multiplication, and division and extend their whole number understanding to rational numbers, maintaining the properties of operations and the relationships between addition and subtraction, and multiplication and division. Explaining and interpreting the rules for addition, subtraction, multiplication and division with negative numbers by applying the properties of arithmetic, and by viewing negative numbers in terms of everyday contexts (e.g., amounts owed or temperatures below zero) Representing problems set in context, using diagrams to solve the problems so they can appreciate how the mathematical concepts are related to real life. Solve problems involving fractional amounts set in context.
+– revisit the operations of addition,
+multiplication, subtraction and division in
+the following domains:
+• N of natural numbers
+• Z of integers
+• Q of rational numbers
+and use the number line to represent the
+order of these numbers
+– investigate models such as decomposition,
+skip counting, arranging items in arrays
+and accumulating groups of equal size to
+make sense of the operations of addition,
+subtraction, multiplication and division, in
+N where the answer is in N including their
+inverse operations
+– investigate the properties of arithmetic:
+commutative, associative and distributive
+laws and the relationships between them
+– appreciate the order of operations,
+including the use of brackets
+– investigate models, such as the number
+line, to illustrate the operations of
+addition, subtraction, multiplication and
+division in Z
+– generalise and articulate observations of
+arithmetic operations
+– investigate models to help think about
+the operations of addition, subtraction,
+multiplication and division of rational
+numbers
+– consolidate the idea that equality is a
+relationship in which two mathematical
+expressions hold the same value
+– analyse solution strategies to problems
+– calculate percentages
+– use the equivalence of fractions, decimals
+and percentages to compare proportions
+– consolidate their understanding and
+their learning of factors, multiples and
+prime numbers in N and the relationship
+between ratio and proportion
+– check a result by considering whether it
+is of the right order of magnitude and by
+working the problem backwards; round off
+a result
+– make and justify estimates and
+approximations of calculations
+– present numerical answers to the degree
+of accuracy specified
+– express non-zero positive rational
+numbers in the form
+$a\times10^n$, where n ∈ Z and 1 ≤ a &lt; 10
+
+N2 Indices (3.2; p. 30)
+Representing numbers as squares, cubes, square roots, and reciprocals
+– solve contextual problems involving
+numbers represented in the following
+ways: $\sqrt a,\ a^{1/2},\ a^2,\ a^3,\ \frac1a$
+
+N3 Arithmetic (3.3; p. 32)
+Solving everyday problems, including problems involving mobile phone tariffs, currency transactions, shopping, VAT, meter readings, and timetables. Making value for money calculations and judgments. Using ratio and proportion. Measure and time.
+– solve problems that involve finding profit
+or loss, % profit or loss (on the cost
+price), discount, % discount, selling price,
+compound interest for not more than 3
+years, income tax (standard rate only),
+net pay (including other deductions of
+specified amounts)
+– calculate, interpret and apply units of
+measure and time
+– solve problems that involve calculating
+average speed, distance and time
+
+N4 Length, area and volume (3.4; p. 32)
+2D shapes and 3D solids, including nets of solids. Using nets to analyse figures and to distinguish between surface area and volume. Problems involving perimeter, surface area and volume. Modelling real-world situations and solving a variety of problems (including multi-step problems) involving surface areas, and volumes of cylinders and rectangular solids. The circle, and develop an understanding of the relationship between its circumference, diameter and π.
+– investigate the nets of rectangular solids
+and cylinders
+– select and use suitable strategies to find
+length of the perimeter and the area of
+the following plane figures: disc, triangle,
+rectangle, square, and figures made from
+combinations of these
+– select and use suitable strategies to
+estimate the area of a combination of
+regular and irregular shapes
+– select and use suitable strategies to
+find the volume and surface area of
+rectangular solids, cylinders and spheres
+– draw and interpret scaled diagrams
+
+GT1 Synthetic geometry (2.1; p. 24)
+Constructions and how to apply these in real-life situations. Dynamic geometry software. The instruments that are used to perform constructions with precision.
+– revisit constructions 4,5,10,13 and 15
+in real-life contexts
+– draw a circle of given radius
+– use the instruments: straight edge,
+compass, ruler, protractor and set
+square appropriately when drawing
+geometric diagrams
+
+GT2 Co-ordinate geometry (2.2; p. 24)
+Co-ordinating the plane. Linear relationships in real-life contexts and representing these relationships in tabular and graphical form. Equivalence of the slope of the graph and the rate of change of the relationship. Comparing linear relationships in real-life contexts, paying particular attention to the significance of the start value and the rate of change. The significance of the point of intersection of two linear relationships.
+– select and use suitable strategies
+(graphic, numeric, mental) for finding
+solutions to real-life problems involving
+up to two linear relationships
+
+GT3 Trigonometry (2.3; p. 24)
+Right-angled triangles. Trigonometric ratios.
+– apply the result of the theorem of
+Pythagoras to solve right-angled
+triangle problems of a simple nature
+involving heights and distances
+– use trigonometric ratios to solve real
+world problems involving angles
+
+GT4 Transformation geometry, enlargements (2.4; p. 24)
+Translations, central symmetry, axial symmetry and rotations. Enlargements.
+– locate axes of symmetry in simple
+shapes
+– recognise images of points and objects
+under translation, central symmetry,
+axial symmetry and rotation
+– investigate enlargements and their
+effect on area, paying attention to
+• centre of enlargement
+• scale factor k
+where 0&lt;k&lt;1, k&gt;1 k ∈ Q
+– solve problems involving enlargements
+
+AF1a Generating arithmetic expressions from repeating patterns (4.1(a); p. 36)
+Patterns and the rules that govern them; students construct an understanding of a relationship as that which involves a set of inputs, a set of outputs and a correspondence from each input to each output.
+– use tables to represent a repeating-pattern
+situation
+– generalise and explain patterns and relationships
+in words and numbers
+– w rite arithmetic expressions for particular terms in
+a sequence
+
+AF1b Representing situations with tables, diagrams and graphs (4.1(b); p. 36)
+Relations derived from some kind of context – familiar, everyday situations, imaginary contexts or arrangements of tiles or blocks. Students look at various patterns and make predictions about what comes next.
+– use tables, diagrams and graphs as tools for
+representing and analysing linear patterns and
+relationships
+– develop and use their own generalising strategies
+and ideas and consider those of others
+– present and interpret solutions, explaining and
+justifying methods, inferences and reasoning
+
+AF1c Finding formulae (4.1(c); p. 36)
+Ways to express a general relationship arising from a pattern or context.
+– find the underlying formula written in words from
+which the data is derived (linear relationships)
+
+AF1d Examining algebraic relationships (4.1(d); p. 36)
+Features of a linear relationship and how these features appear in the different representations. Constant rate of change. Proportional relationships.
+– show that relations have features that can be
+represented in a variety of ways
+– distinguish those features that are especially
+useful to identify and point out how those features
+appear in different representations: in tables,
+graphs, physical models, and formulae expressed
+in words
+– use the representations to reason about the
+situation from which the relationship is derived
+and communicate their thinking to others
+– discuss rate of change and the y-intercept;
+consider how these relate to the context from
+which the relationship is derived, and identify how
+they can appear in a table, in a graph and in a
+formula
+– decide if two linear relationships have a common
+value
+– recognise problems involving direct proportion
+and identify the necessary information to solve
+them
+
+AF1e Relations without formulae (4.1(e); p. 36)
+Using graphs to represent phenomena quantitatively.
+– explore graphs of motion
+– make sense of quantitative graphs and draw
+conclusions from them
+– make connections between the shape of a graph
+and the story of a phenomenon
+– describe both quantity and change of quantity on
+a graph
+
+AF1f Expressions (4.1(f); p. 36)
+Evaluating expressions derived from real life contexts.
+– evaluate expressions given the value of the
+variables
+
+AF2 Solving equations (4.2; p. 38)
+Solving linear equations set in context.
+– select and use suitable strategies (graphic,
+numeric, mental) for finding solutions to
+equations of the form:
+f(x) = g(x), with f(x) = ax+b, g(x) = cx+d,
+where a, b, c, d ∈ Q
+and interpret the results
+
+AF3 Inequalities (4.3; p. 38)
+Solving linear inequalities set in context.
+– select and use suitable strategies (graphic,
+numeric, mental) for finding solutions to
+inequalities of the form:
+• g(x) ≤ k, g(x) ≥ k,
+• g(x) &lt; k, g(x) &gt; k,
+where g(x) = ax + b and a, b, k ∈ Q
+and interpret the results
+
+AF5 Functions (5.1; p. 42)
+Functions as a special type of relationship. Representing linear functions set in context graphically.
+– recognise that a function assigns a unique output
+to a given input
+– graph functions of the form ax+b
+where a,b ∈ Q, x ∈ R
+
+SP1 Counting (1.1; p. 16)
+Listing outcomes of experiments in a systematic way.
+– list all possible outcomes of an experiment
+– apply the fundamental principle of
+counting
+
+SP2 Concepts of probability (1.2; p. 16)
+The probability of an event occurring: students progress from informal to formal descriptions of probability. Predicting and determining probabilities. Difference between experimental and theoretical probability.
+– decide whether an everyday event is likely
+or unlikely to occur
+– recognise that probability is a measure on
+a scale of 0-1 of how likely an event is to
+occur
+– use the language of probability to discuss
+events, including those with equally likely
+outcomes
+– estimate probabilities from experimental
+data
+– recognise that, if an experiment is
+repeated, there will be different outcomes
+and that increasing the number of times
+an experiment is repeated generally leads
+to better estimates of probability
+– associate the probability of an event with
+its long-run, relative frequency
+
+SP3 Outcomes of simple random processes (1.3; p. 16)
+Finding the probability of equally likely outcomes.
+– construct sample spaces for two
+independent events
+– apply the principle that, in the case of
+equally likely outcomes, the probability
+is given by the number of outcomes
+of interest divided by the total number
+of outcomes (examples using coins,
+dice, spinners, containers with different
+coloured objects, playing cards, sports
+results, etc.)
+
+SP4 Statistical reasoning with an aim to becoming a statistically aware consumer (1.4; p. 16)
+Situations where statistics are misused and learn to evaluate the reliability and quality of data and data sources. Different types of data.
+– engage in discussions about the purpose
+of statistics and recognise misconceptions
+and misuses of statistics
+– discuss populations and samples
+– decide to what extent conclusions can be
+generalised
+– work with different types of data:
+• categorical: nominal or ordinal
+• numerical: discrete or continuous
+in order to clarify the problem at hand
+
+SP5 Finding, collecting and organising data (1.5; p. 18)
+The use of statistics to gather information from a selection of the population with the intention of making generalisations about the whole population. Formulating a statistics question based on data that vary, allowing for distinction between different types of data.
+– clarify the problem at hand
+– formulate one (or more) questions that
+can be answered with data
+– explore different ways of collecting
+data
+– generate data, or source data from
+other sources including the internet
+– select a sample from a population
+(Simple Random Sample)
+– recognise the importance of
+representativeness so as to avoid
+biased samples
+– design a plan and collect data on the
+basis of above knowledge
+– summarise data in diagrammatic
+form, including data presented in
+spreadsheets
+
+SP6 Representing data graphically and numerically (1.6; p. 18)
+Methods of representing data. Students develop a sense that data can convey information and that organising data in different ways can help clarify what the data have to tell us. They see a data set as a whole and so are able to use proportions and measures of centre to describe the data.
+Graphical
+– select appropriate methods to
+represent and describe the sample
+(univariate data only)
+– evaluate the effectiveness of different
+displays in representing the findings of
+a statistical investigation conducted by
+others
+– use pie charts, bar charts, line plots,
+histograms (equal intervals), stem and
+leaf plots to display data
+– use appropriate graphical displays to
+compare data sets
+Numerical
+– use a variety of summary statistics to
+describe the data:
+• central tendency
+mean, median, mode
+• variability – range
+
+SP7 Analysing, interpreting and drawing conclusions from data (1.7; p. 20)
+Drawing conclusions from data; limitations of conclusions.
+– interpret graphical summaries of data
+– relate the interpretation to the original
+question
+– recognise how sampling variability
+influences the use of sample
+information to make statements about
+the population
+– use appropriate tools to describe
+variability, drawing inferences about
+the population from the sample
+– interpret the analysis
+– relate the interpretation to the original
+question</pre></div></details>
+      <details class="guide" id="lc-physics"><summary><span class="guide-title">My Leaving Certificate Physics</span><span class="badge">My version · Version 5</span><span class="badge">Ordinary and Higher Level</span></summary><div class="guide-body"><p class="guide-meta">This is your condensed working version. The source notes that content descriptors are condensed and that the official specification remains the authoritative original.</p><div class="guide-actions"><button type="button" data-copy="text-lc-physics">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_Physics_v5.pdf">Download my PDF</a><a href="LC_new-PHYSICS-Spec-_Optimized.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-lc-physics">Unifying Strand: The Nature of Science
+U1 Scientific knowledge
+Content descriptors (condensed): Nature of scientific knowledge; global scientific enterprise; openness, communication, international conventions, peer review, reproducibility
+and bias.
+Students should be able to:
+1. appreciate how scientists work and how scientific ideas are modified over time
+2. conduct research relevant to a scientific issue, evaluate different sources of
+information including secondary data, understanding that a source may lack
+detail or show bias
+
+U2 Investigating in science
+Content descriptors (condensed): Questions, predictions, objectivity, random and
+systematic error, accuracy, precision, repeatability, reproducibility, SI units, prefixes,
+order of magnitude, conversions, significant figures and communication of findings.
+Students should be able to:
+1. recognise and pose questions that are appropriate for scientific investigation
+2. pose testable hypotheses developed using scientific theories and explanations,
+and evaluate and compare strategies for investigating hypotheses s, diagrams,
+numbers, graphs and equations
+3. design, plan and conduct investigations; explain how reliability, accuracy, precision, error, fairness, safety, integrity, and the selection of suitable equipment
+have been considered
+4. produce and select data (qualitatively/quantitatively), critically analyse data to
+identify patterns and relationships, identify anomalous observations, draw and
+justify conclusions
+5. review and reflect on the skills and thinking used in carrying out investigations,
+and apply their learning and skills to solving problems in unfamiliar contexts
+6. organise and communicate their research and investigative findings in a variety
+of ways fit for purpose and audience, using relevant scientific terminology and
+representations
+
+2 Contents
+
+U3 Science in society
+Content descriptors (condensed): Evidence, relevance, accuracy, bias; economic, social,
+sustainability and ethical factors.
+Students should be able to:
+1. evaluate media-based arguments concerning science and technology
+2. research and present information on the contribution that scientists make to
+scientific discovery and invention, and evaluate its impact on society
+
+U4 Modelling in Physics
+Content descriptors (condensed): Generating, using, modifying and verifying models.
+Students should be able to:
+1. appreciate that models • are simplified representations of complex systems
+or phenomena with underlying assumptions • can be modified as more data
+becomes available from the system/phenomenon • can predict the behaviour of
+a system/phenomenon
+2. make connections between mathematical representations of a system and data
+about the system obtained from that system with integrity through reliable,
+accurate, and precise observation and safe and fair experiment
+
+U4 Unit analysis
+Content descriptors (condensed): Dimensional/unit analysis and order of magnitude
+estimates.
+Students should be able to:
+1. evaluate and articulate whether an answer is reasonable by analysing the dimensions / units and the order of magnitude
+
+3 Contents
+
+Strand 1: Forces and Motion
+1.1 Particle motion in a straight line
+Content descriptors (condensed): Displacement, velocity, acceleration and time; v =
+∆s ∆v 1 2
+∆t , a = ∆t ; displacement–time and velocity–time graphs; v = u + at, s = ut + 2 at ,
+v 2 = u2 + 2as; scalars and vectors; resolving and adding vectors.
+Students should be able to:
+1. model motion of a particle in a straight line
+2. investigate constant and varying linear motion using primary and secondary
+data
+3. derive the kinematic equations
+4. verify the law of addition of vectors using primary and secondary data
+in one and two dimensions
+
+1.2 Forces acting on a particle
+Content descriptors (condensed): Newton's laws; mass, centre of mass, force; normal,
+frictional, resistant, tension, buoyancy and gravitational forces; resultant force; P =
+F/A, P = hρg, ρ = m/v, p = mv; collisions and momentum conservation.
+Students should be able to:
+1. model real-world situations using Newton’s laws of motion
+2. verify Newton’s 2nd law of motion (Fnet = ma) using primary and secondary
+data
+3. model problems involving the motion of a particle under a constant resultant
+force
+4. solve problems relating to solids resting on a surface and pressure within fluids
+5. investigate density
+6. investigate the principle of conservation of momentum using primary and secondary data
+7. verify using secondary data that collisions are governed by Newton’s laws of
+motion
+8. model direct collisions in one dimension and in two dimensions using
+perpendicular and parallel components
+
+4 Contents
+
+1.3 Stretching and compressing objects
+Content descriptors (condensed): Stretching and compressing objects; Hooke's law:
+F = −ks.
+Students should be able to:
+1. investigate the force needed to compress or stretch an object using primary and
+secondary data
+2. verify Hooke’s law for elastic objects using primary and secondary data
+3. solve problems involving compressed and stretched materials
+
+1.4 A work-energy model for analysing particle motion
+Content descriptors (condensed): Ep = mgh, Ek = 12 mv 2 , W = F s, P = W/t; elastic
+potential energy Ep = 12 ks2 ; conservation of energy.
+Students should be able to:
+1. define work done by a constant force
+2. model real life situations describing gravitational potential energy, elastic
+potential energy , kinetic energy, work done and the rate of doing work
+3. solve problems involving compressed and stretched materials
+4. investigate the principle of conservation of energy using primary and secondary
+data
+5. apply the principle of conservation of energy to real life situations
+
+1.5 Forces acting in a gravitational field
+Content descriptors (condensed): Models for g: g = 4π 2 l/T 2 , g = 2s/t2 ,√︂g = Gm/r2 ,
+g = P/(hρ); universal gravitation F = Gm1 m2 /r2 ; escape velocity ve = 2GM/r.
+Students should be able to:
+1. verify at least one model to determine using primary data and all four using
+secondary data
+2. model the gravitational field strength at any point in a gravitational field,
+including at the surface of a planet
+3. calculate escape velocity from celestial bodies
+
+5 Contents
+
+1.6 Uniform circular motion
+Content descriptors (condensed): Centripetal force F = mv 2 /r; gravity and planetary
+motion, T 2 = 4π 2 R3 /(GM ); satellite orbits and their uses.
+Students should be able to:
+1. explain centripetal force
+2. model the dynamics of an object moving in a circle with constant
+angular velocity
+3. verify Kepler’s 3rd law using secondary data
+4. model situations involving the orbits of planets and satellites in near Earth and
+geostationary orbits
+
+6 Contents
+
+Strand 2: Wave Motion and Energy Transfer
+2.1 The transfer of heat energy and temperature change
+Content descriptors (condensed): Temperature, thermometric properties, thermometers, Kelvin and Celsius scales; heat capacity C = Q/∆θ, specific heat capacity
+c = Q/(m∆θ); latent heat L = Q, specific latent heat l = Q/m; heat pumps,
+conduction, convection, changes of state, efficiency 100Po /Pi , U-value.
+Students should be able to:
+1. analyse the suitability of materials for use as thermometers using primary and
+secondary data
+2. determine specific heat capacity using primary data (solid or liquid) and secondary data (solid and liquid)
+3. determine the specific latent heat using primary data (vaporisation of steam or
+fusion of ice) and secondary data (vaporisation of steam and fusion of ice)
+4. verify mathematical models of heat energy, latent heat and temperature change
+using secondary data
+5. solve real life problems involving heat transfer, change of state and improving
+efficiency
+6. investigate the impact of insulation on energy consumption and sustainability
+using secondary sources
+
+2.2 Travelling waves as models of disturbances transferring
+energy without transferring matter
+Content descriptors (condensed): Mechanical/electromagnetic, longitudinal/transverse
+waves, radiation; rest position, displacement, trough, crest, amplitude, wavelength,
+velocity, period and frequency; T = 1/f , v = f λ, c = f λ; amplitude and energy;
+resonance.
+Students should be able to:
+1. model wave motion
+2. investigate resonance in real life situations using secondary sources
+
+7 Contents
+
+2.3 Wave behaviour caused by the interaction of waves with
+their environment
+Content descriptors (condensed): Ray diagrams; reflection i = r; refraction n =
+sin i/ sin r, n = c1 /c2 , n = 1/ sin C; critical angle, total internal reflection; converging
+and diverging lenses.
+Students should be able to:
+1. model wave behaviour; reflection, refraction, diffraction, interference, polarisation
+2. verify models for refraction using primary and secondary data
+3. verify the model (1/f = 1/u + 1/v) using primary and secondary data for
+converging lenses and secondary data for diverging lenses
+4. investigate the use of optics in technological and medical contexts using secondary
+sources
+
+2.4 Electromagnetic Energy
+Content descriptors (condensed): Electromagnetic spectrum, energy sources, ionising
+radiation, dispersion; irradiance I = P/A.
+Students should be able to:
+1. categorise electromagnetic waves by their wavelength, frequency, ionising ability
+and everyday use
+2. demonstrate dispersion and explain the phenomenon
+3. investigate solar irradiance and its impact on life on earth using secondary
+sources
+
+2.5 Sound Energy
+Content descriptors (condensed): Sound propagation through a medium; ultrasound.
+Students should be able to:
+1. examine evidence to support the mechanical wave nature of sound
+2. relate the pitch and loudness of sounds to their wave characteristics using
+observation and secondary data
+3. investigate the use of ultrasound in technological and medical contexts using
+secondary sources
+
+8 Contents
+
+2.6 Principle of superposition of waves
+Content descriptors (condensed): Stationary waves on strings; nodes, antinodes,
+harmonics and fundamental frequency; coherence, interference, Young's slits and
+diffraction grating; nλ = d sin θ.
+Students should be able to:
+1. model standing waves on a stretched string
+√︂
+2. verify the model for a particular string (f = 2l1 T /µ) using primary and
+secondary data
+3. verify the relationship between the length of a string and the frequency of a
+standing wave using secondary data
+4. investigate the wave nature of light and determine its wavelength using
+primary and secondary data
+
+2.7 Wave effects
+Content descriptors (condensed): Doppler effect: f ′ = f c/(c ± u).
+Students should be able to:
+1. model real life situations involving the Doppler effect
+2. investigate the Doppler effect in real life applications using secondary sources
+
+9 Contents
+
+Strand 3: Electric and Magnetic Fields and their
+Interactions
+3.1 Charge interactions
+Content descriptors (condensed): Neutral and charged objects, atomic structure,
+free and bound electrons, charging by friction and induction, grounding, charge
+conservation, distribution of charge on conductors and insulators.
+Students should be able to:
+1. demonstrate forces • between charged objects • between charged and neutral
+objects
+2. classify materials as conductors or insulators
+3. describe the behaviour of insulators and conductors
+4. solve problems involving static electrical phenomena
+
+3.2 Modelling electric fields
+1 q1 q2
+Content descriptors (condensed): Coulomb's law F = 4πϵ 0 d
+2 ; electric potential
+
+V = W/q, field strength E = F/q, vector fields and F = qE.
+Students should be able to:
+1. model the electrostatic force between point charges
+2. discuss the electric field as a model for the non-contact interaction between
+charged objects
+3. define electric field strength at a point
+4. use field lines to represent the relative strength and direction of electric fields
+around charged objects
+
+3.3 Electric circuits
+Content descriptors (condensed): Potential, current, work, power, voltage and emf;
+I = q/t, V = W/q, W = I 2 Rt, P = I 2 R, P = V I; series and parallel circuits, mains
+safety, earthing, MCBs, RCDs; doping, n-type, p-type, p-n junction, depletion layer,
+transistor switches; circuit components, resistance, resistivity, V = IR, R = ρl/A;
+non-ohmic conductors, heating, conservation of charge and energy; R = R1 + R2 + · · · ,
+1/R = 1/R1 + 1/R2 + · · · .
+Students should be able to:
+
+10 Contents
+
+1. model • the relationship between current and charge • the relationship between
+work, charge and potential difference • the relationship between electric current,
+conventional current, power and resistance • series and parallel circuits • the
+rate of conversion of electrical energy in components of electric circuits • fuses
+and circuit breakers
+2. investigate the use of semi-conductors in real-world applications using secondary
+sources
+3. model the relationship between current flowing through and the voltage across
+a diode in forward and reverse bias using primary and secondary data
+4. verify the relationship between current flowing through and the voltage across
+an ohmic conductor using primary and secondary data
+5. investigate the relationship between current flowing through and the voltage
+across non-ohmic conductors using primary and secondary data
+6. investigate the effect of varying temperature on the resistance of a conductor
+using primary and secondary data
+7. model resistances in series and parallel in electrical circuits using primary and
+secondary data
+8. derive and use the formulae for resistors in series and parallel
+
+3.4 Magnetic fields around permanent and temporary magnets
+Content descriptors (condensed): Magnetic field interactions; magnetic effect of
+current; force on moving charge F = Bqv; ferrous solenoid cores.
+Students should be able to:
+1. model the relative strength and direction of magnetic fields around • a single
+permanent magnet and permanent magnets in close proximity • current carrying
+wire • current carrying solenoid with and without ferrous core
+2. investigate the use of permanent and temporary magnets in real life situations
+using secondary sources
+
+3.5 The force experienced by a current-carrying conductor in
+a magnetic field
+Content descriptors (condensed): Fleming's left/right-hand rules; F = BIL; simple
+DC motor and split-ring commutator.
+Students should be able to:
+
+11 Contents
+
+1. investigate the relationship between the magnetic field and the electromagnetic
+force on a current- carrying conductor
+2. model the motor effect
+3. model a DC motor
+
+3.6 Induced potential difference and the generator effect
+Content descriptors (condensed): Magnetic flux Φ = BA; Faraday's and Lenz's laws;
+E = −dΦ/dt; mutual inductance,
+√ transformers,
+√ Vs /Vp = Ns /Np , Is Vs = Ip Vp ; AC and
+DC generators; Vrms = V0 / 2, Irms = I0 / 2.
+Students should be able to:
+1. investigate the relationship between a change in magnetic flux on any induced
+emf and subsequent current flow in a conducting coil
+2. model • the generator effect • ac and dc generators • transformers
+3. investigate the use of induced potential difference in a variety of applications
+using secondary sources
+4. solve problems involving the efficiency of transformers
+5. investigate transmission losses in the National grid using secondary sources
+6. investigate issues related to electrical generation and distribution using secondary
+sources
+
+12 Contents
+
+Strand 4: Modern Physics Atomic and Nuclear
+4.1 The electron
+Content descriptors (condensed): Electron charge e = 1.602 × 10−19 C; cathode rays,
+hot cathodes; deflection of electron beams in uniform electric and magnetic fields;
+absorption by metals.
+Students should be able to:
+1. analyse evidence supporting the existence and properties of the electron
+2. verify the basic principles of thermionic emission using secondary evidence
+3. predict the deflection of a beam of electrons in an electric and magnetic field
+
+4.2 Photoelectric emission and X-Ray production
+Content descriptors (condensed): Photoelectric emission, limitations of wave theory,
+E = hf , Φ = hf0 , threshold frequency and work function; conservation of energy
+E = Φ + 12 mvmax
+; sensors; X-ray tubes.
+Students should be able to:
+1. use secondary data to verify the photoelectric effect and the effect of varying •
+the intensity of incident radiation • the frequency of incident radiation
+2. explain how photoelectric emission supports the particle model of light
+3. relate the photoelectric effect to the operation of a photocell
+4. investigate real life applications of the photoelectric effect using secondary
+sources
+5. compare x-ray production and the photoelectric effect
+
+4.3 Early models of the atom
+Content descriptors (condensed): Thomson–Rutherford–Bohr models, energy levels
+and quantum leaps; E2 − E1 = hf .
+Students should be able to:
+1. model the atom and emission spectra of atoms
+2. appreciate how the analysis of emission spectra data has contributed to our
+understanding of the universe
+
+13 Contents
+
+4.4 Radioactivity
+Content descriptors (condensed): Detection, isotopes, nuclear stability, mass defect
+and binding energy; alpha, beta and gamma radiation, safety and decay; strong and
+weak nuclear forces; A = −dN/dt, A = λN , T1/2 = ln 2/λ.
+Students should be able to:
+1. analyse evidence to support the existence of natural background radiation
+2. classify radioactive emissions in terms of their • relative ionising effects •
+relative penetrating powers • charge and mass • deflection in electric and
+magnetic fields
+3. model spontaneous radioactive decay
+4. examine the model of half -life in radioactive decay and use it to solve
+problems involving the activity or the amount of a radioactive sample
+
+4.5 Mass energy equivalence
+Content descriptors (condensed): Nuclear transformation, E = mc2 , particle acceleration, evolving Standard Model, fermions (quarks and leptons), bosons, matter and
+antimatter.
+Students should be able to:
+1. analyse Cockcroft and Walton’s experiment and appreciate its significance as
+the first nuclear transformation by artificially accelerated particles
+2. describe matter in terms of fundamental particles and their anti-particles using
+secondary sources
+3. describe how forces are communicated between fundamental particles using
+secondary sources
+
+4.6 Harnessing energy from nuclear processes
+Content descriptors (condensed): E = mc2 ; controlled and uncontrolled chain reactions; positron–electron annihilation.
+Students should be able to:
+1. describe nuclear fission, nuclear fusion and particle– antiparticle
+interactions
+2. evaluate evidence about issues related to nuclear fission and fusion in electrical
+generation using secondary sources
+
+14 Contents</pre></div></details>
+      <details class="guide" id="jc-science"><summary><span class="guide-title">My Junior Cycle Science</span><span class="badge">My version · Version 5</span><span class="badge">Junior Cycle</span></summary><div class="guide-body"><p class="guide-meta">The source package says it retains all 46 numbered learning outcomes, original strand and element headings, and the introductory phrase.</p><div class="guide-actions"><button type="button" data-copy="text-jc-science">Copy this text into ChatGPT</button><a href="learning-outcomes/LO_Science_v5.pdf">Download my PDF</a><a href="Specification-for-Junior-Cycle-Science.pdf">Official original specification · PDF</a><span class="copy-status" aria-live="polite"></span></div><pre id="text-jc-science">Strand one: The nature of science
+Understanding about science
+Students should be able to:
+NS1 appreciate how scientists work and how scientific ideas are modified over time.
+
+Investigating in science
+Students should be able to:
+NS2 recognise questions that are appropriate for scientific investigation, pose testable
+hypotheses, and evaluate and compare strategies for investigating hypotheses
+NS3 design, plan and conduct investigations; explain how reliability, accuracy, precision, fairness, safety, ethics, and the selection of suitable equipment have been
+considered
+NS4 produce and select data (qualitatively/quantitatively), critically analyse data
+to identify patterns and relationships, identify anomalous observations, draw
+and justify conclusions
+NS5 review and reflect on the skills and thinking used in carrying out investigations,
+and apply their learning and skills to solving problems in unfamiliar contexts.
+
+Communicating in science
+Students should be able to:
+NS6 conduct research relevant to a scientific issue, evaluate different sources of
+information including secondary data, understanding that a source may lack
+detail or show bias
+NS7 organise and communicate their research and investigative findings in a variety
+of ways fit for purpose and audience, using relevant scientific terminology and
+representations
+NS8 evaluate media-based arguments concerning science and technology.
+
+Science in society
+Students should be able to:
+NS9 research and present information on the contribution that scientists make to
+scientific discovery and invention, and its impact on society
+NS10 appreciate the role of science in society; and its personal, social and global
+importance; and how society influences scientific research.
+
+2 Contents
+
+Strand two: Earth and space
+Building blocks
+Students should be able to:
+ES1 describe the relationships between various celestial objects including moons,
+asteroids, comets, planets, stars, solar systems, galaxies and space
+ES2 explore a scientific model to illustrate the origin of the universe
+ES3 interpret data to compare the Earth with other planets and moons in the solar
+system, with respect to properties including mass, gravity, size, and composition.
+
+Systems and interactions
+Students should be able to:
+ES4 develop and use a model of Earth-Sun-Moon system to describe predictable
+phenomena observable on Earth, including seasons, lunar phases, and eclipses
+of the Sun and the Moon
+ES5 describe the cycling of matter, including that of carbon and water, associating
+it with biological and atmospheric phenomena.
+
+Energy
+Students should be able to:
+ES6 research different energy sources; formulate and communicate an informed view
+of ways that current and future energy needs on Earth can be met.
+
+Sustainability
+Students should be able to:
+ES7 illustrate how earth processes and human factors influence Earth’s climate,
+evaluate effects of climate change and initiatives that attempt to address those
+effects
+ES8 examine some of the current hazards and benefits of space exploration and
+discuss the future role and implications of space exploration in society.
+
+3 Contents
+
+Strand three: Chemical world
+Building blocks
+Students should be able to:
+CW1 investigate whether mass is unchanged when chemical and physical changes
+take place
+CW2 develop and use models to describe the atomic nature of matter; demonstrate
+how they provide a simple way to account for the conservation of mass, changes
+of state, physical change, chemical change, mixtures, and their separation
+CW3 describe and model the structure of the atom in terms of the nucleus, protons,
+neutrons and electrons; comparing mass and charge of protons neutrons and
+electrons
+CW4 classify substances as elements, compounds, mixtures, metals, non-metals,
+solids, liquids, gases and solutions.
+
+Systems and interactions
+Students should be able to:
+CW5 use the Periodic Table to predict the ratio of atoms in compounds of two
+elements
+CW6 investigate the properties of different materials including solubilities, conductivity, melting points and boiling points
+CW7 investigate the effect of a number of variables on the rate of chemical reactions
+including the production of common gases and biochemical reactions
+CW8 investigate reactions between acids and bases; use indicators and the pH scale.
+
+Energy
+Students should be able to:
+CW9 consider chemical reactions in terms of energy, using the terms exothermic,
+endothermic and activation energy, and use simple energy profile diagrams to
+illustrate energy changes.
+
+Sustainability
+Students should be able to:
+CW10 evaluate how humans contribute to sustainability through the extraction, use,
+disposal, and recycling of materials.
+
+4 Contents
+
+Strand four: Physical world
+Building blocks
+Students should be able to:
+PW1 select and use appropriate measuring instruments
+PW2 identify and measure/calculate length, mass, time, temperature, area, volume, density, speed, acceleration, force, potential difference, current, resistance,
+electrical power.
+
+Systems and interactions
+Students should be able to:
+PW3 investigate patterns and relationships between physical observables
+PW4 research and discuss a technological application of physics in terms of scientific,
+societal and environmental impact
+PW5 design and build simple electronic circuits.
+
+Energy
+Students should be able to:
+PW6 explain energy conservation and analyse processes in terms of energy changes
+and dissipation
+PW7 design, build, and test a device that transforms energy from one form to
+another in order to perform a function; describe the energy changes and ways of
+improving efficiency.
+
+Sustainability
+Students should be able to:
+PW8 research and discuss the ethical and sustainability issues that arise from our
+generation and consumption of electricity.
+
+5 Contents
+
+Strand five: Biological world
+Building blocks
+Students should be able to:
+BW1 investigate the structures of animal and plant cells and relate them to their
+functions
+BW2 describe asexual and sexual reproduction; explore patterns in the inheritance
+and variation of genetically controlled characteristics
+BW3 outline evolution by natural selection and how it explains the diversity of living
+things.
+
+Systems and interactions
+Students should be able to:
+BW4 describe the structure, function, and interactions of the organs of the human
+digestive, circulatory, and respiratory systems
+BW5 conduct a habitat study; research and investigate the adaptation, competition
+and interdependence of organisms within specific habitats and communities
+BW6 evaluate how human health is affected by: inherited factors and environmental
+factors including nutrition; lifestyle choices; examine the role of micro-organisms
+in human health.
+
+Energy
+Students should be able to:
+BW7 describe respiration and photosynthesis as both chemical and biological processes; investigate factors that affect respiration and photosynthesis
+BW8 explain how matter and energy flow through ecosystems.
+
+Sustainability
+Students should be able to:
+BW9 explain human sexual reproduction; discuss medical, ethical, and societal issues
+BW10 evaluate how humans can successfully conserve ecological biodiversity and
+contribute to global food production; appreciate the benefits that people obtain
+from ecosystems.
+
+6 Contents</pre></div></details>
+      <details class="guide" id="lc-applied-maths"><summary><span class="guide-title">Leaving Certificate Applied Mathematics</span><span class="badge original">Original only so far</span></summary><div class="guide-body"><p class="guide-meta">Original specification available · personal quick version not found in the uploaded set. When you prepare your LaTeX version, it can sit here beside the original.</p><p><a href="LC_applied_Maths_Optimized.pdf">Open the official original specification · PDF</a></p></div></details>
+      <details class="guide" id="lc-computer-science"><summary><span class="guide-title">Leaving Certificate Computer Science</span><span class="badge original">Original only so far</span></summary><div class="guide-body"><p class="guide-meta">Original specification available · personal quick version not found in the uploaded set. When you prepare your LaTeX version, it can sit here beside the original.</p><p><a href="LC_LC-Computer-Science-speci.pdf">Open the official original specification · PDF</a></p></div></details>
+    </div><p class="footer-note">The text above is copied from your own working outcome files. For exact official wording, use the linked original PDF. Some personal versions condense descriptors, so check the note beside the relevant guide.</p></main>
+  <script>
+    const search = document.getElementById('guide-search');const status = document.getElementById('search-status');const guides = [...document.querySelectorAll('details.guide')];
+    search.addEventListener('input', () => {const q=search.value.trim().toLocaleLowerCase();let count=0;for(const guide of guides){const match=!q||guide.textContent.toLocaleLowerCase().includes(q);guide.hidden=!match;if(match)count++;if(q&&match)guide.open=true;}status.textContent=q?`${count} matching subject${count===1?'':'s'}`:'';});
+    document.querySelectorAll('[data-copy]').forEach(button=>{button.addEventListener('click',async()=>{const pre=document.getElementById(button.dataset.copy);const message=button.parentElement.querySelector('.copy-status');try{await navigator.clipboard.writeText(pre.textContent);message.textContent='Copied. You can paste it into ChatGPT.';}catch{message.textContent='Clipboard access was blocked. Select the text below and copy it.';}});});
+  </script>
+</body>
+</html>
